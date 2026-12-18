@@ -41,7 +41,7 @@ src_install() {
 	doins -r data/
 	# libsdl_mixer_plugin.so seems unused. It is referenced in
 	# music_and_sound.cpp but not in any binaries.
-	doexe dwarfort libfmod_plugin.so libfmod.so.* libg_src_lib.so
+	doexe dwarfort libfmod_plugin.so libfmod*.so.* libg_src_lib.so
 
 	dobin "$(prefixify_ro "${FILESDIR}"/dwarf-fortress)"
 
